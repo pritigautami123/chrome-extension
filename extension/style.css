@@ -1,0 +1,37 @@
+body {
+    width: 300px;
+    margin: 0;
+    padding: 16px;
+    font-family: 'Outfit', sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+.dashboard {
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+    color: #3b82f6;
+}
+
+.report {
+    background: white;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    border: 1px solid #e2e8f0;
+}
+
+#reportText {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.loader {
+    color: #64748b;
+    font-size: 0.9rem;
+}
